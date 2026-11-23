@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../plantillas/motion.css">
+<style>
+.scene{isolation:isolate}
+.fs{position:absolute;left:0;right:0;top:0;height:1100px}
+.fc{position:absolute;left:50px;right:50px;text-align:center;color:#fff}
+.fc h1{font-family:"Inter Display",Inter;font-weight:900;font-size:124px;line-height:.94;letter-spacing:-.035em;text-transform:uppercase;text-shadow:0 6px 30px rgba(0,0,0,.25)}
+.fc h3{font-family:"Inter Display",Inter;font-weight:500;font-size:58px;line-height:1.12;margin-top:18px;text-shadow:0 4px 20px rgba(0,0,0,.3)}
+.ln{width:300px;height:5px;background:#fff;margin:30px auto 26px;border-radius:3px}
+.bx{display:inline-block;background:#E70A0F;color:#fff;font-weight:800;font-style:italic;font-size:48px;padding:6px 26px 10px;line-height:1.2}
+.tag{display:inline-block;color:#fff;font-weight:900;font-size:96px;letter-spacing:.02em;padding:4px 40px 12px;margin:34px 0 6px;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.mito{background:#E70A0F}.real{background:#02462D}
+.blur{position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);object-fit:cover;filter:blur(38px) brightness(.7)}
+.full{position:absolute;left:0;width:1080px;object-fit:contain;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent)}
+.endq{position:absolute;left:0;right:0;text-align:center}
+.endq .trae{font-size:58px;font-weight:800;color:#02462D}
+</style></head><body>
+<div id="stage">
+<div class="scene" id="s0" data-start="0.0" data-end="3.2" data-nologo><img class="bg" src="../../fotos/camion-scania-lancarg-bajo-cielo-azul.jpg" style="object-position:50% 0%"><div class="fs" style="background:linear-gradient(180deg,rgba(10,30,50,0.42),rgba(10,30,50,0.19) 60%,transparent)"></div><div class="fc" style="top:130px"><h1 data-in="0.15" style="font-size:112px">¿Mito o<br>realidad?</h1><h3 data-in="0.45">Lo que escuchamos<br>sobre los envíos</h3></div></div>
+<div class="scene" id="s1" data-start="3.2" data-end="7.0" data-nologo><img class="blur" src="../../fotos/caja-de-carton-con-logo-de-transporte-lancarg.jpg"><img class="full" src="../../fotos/caja-de-carton-con-logo-de-transporte-lancarg.jpg" style="top:1180px"><div class="fs" style="background:linear-gradient(180deg,rgba(10,30,50,0.3),rgba(10,30,50,0.14) 60%,transparent)"></div><div class="fc" style="top:200px"><h1 data-in="0.15" style="font-size:112px">“Un solo<br>paquete<br>no viaja”</h1><div data-in="0.9"><div class="tag mito">MITO</div></div><h3 data-in="1.3">Un solo paquete también viaja</h3></div></div>
+<div class="scene" id="s2" data-start="7.0" data-end="10.8" data-nologo><img class="bg" src="../../fotos/vertical/camion-scania-lancarg-en-muelle-logistico.jpg" style="object-position:50% 0%"><div class="fs" style="background:linear-gradient(180deg,rgba(10,30,50,0.42),rgba(10,30,50,0.19) 60%,transparent)"></div><div class="fc" style="top:200px"><h1 data-in="0.15" style="font-size:112px">“Hay que<br>llevarlo a la<br>sucursal”</h1><div data-in="0.9"><div class="tag mito">MITO</div></div><h3 data-in="1.3">Lo dejás en la sucursal<br>o lo retiramos</h3></div></div>
+<div class="scene" id="s3" data-start="10.8" data-end="14.599999999999998" data-nologo><img class="blur" src="../../fotos/scania-blanca-cruzando-el-desierto-al-atardecer.jpg"><img class="full" src="../../fotos/scania-blanca-cruzando-el-desierto-al-atardecer.jpg" style="top:1250px"><div class="fs" style="background:linear-gradient(180deg,rgba(10,30,50,0.3),rgba(10,30,50,0.14) 60%,transparent)"></div><div class="fc" style="top:200px"><h1 data-in="0.15" style="font-size:104px">“Salen<br>camiones todos<br>los días”</h1><div data-in="0.9"><div class="tag real">REALIDAD</div></div><h3 data-in="1.3">Buenos Aires ↔ San Juan<br>y Mendoza</h3></div></div>
+<div class="scene" id="s4" data-start="14.599999999999998" data-end="18.4" data-nologo><img class="bg" src="../../fotos/planchada-descarga-deposito-sj.jpg" style="object-position:50% 50%"><div class="fs" style="background:linear-gradient(180deg,rgba(10,30,50,0.62),rgba(10,30,50,0.28) 60%,transparent)"></div><div class="fc" style="top:200px"><h1 data-in="0.15" style="font-size:112px">“Entregan<br>en destino”</h1><div data-in="0.9"><div class="tag real">REALIDAD</div></div><h3 data-in="1.3">A domicilio o lo retirás<br>en la sucursal</h3></div></div>
+<div class="scene end white" id="fin" data-start="18.4" data-end="23.75" data-nologo><div class="endq" style="top:380px" data-in="0.15"><h2 style="margin:0">¿Te quedó <em>alguna duda</em>?</h2></div><div class="endq" style="top:520px" data-in="0.55"><div class="trae">Transportá tu mercadería con</div></div><div class="endq" style="top:1110px" data-in="2.0"><div class="pill" style="margin:0"><span style="font-size:60px">📲</span><span>Cotizá por WhatsApp<small>264 454-3612</small></span></div></div></div></div>
+<script>window.OVERLAY = [{src: "../../marca/logo-lancarg-animado-horizontal.mp4", start: 18.75, x: 0, y: 715, w: 1080, crop: "1920:520:0:270"}];</script>
+<script src="../../plantillas/motion.js"></script>
+</body></html>
